@@ -1,0 +1,15 @@
+# 四重奏的 Python 依赖，要 Python 3.11 以上。在技能目录里：
+#   uv venv --python 3.12 .venv
+#   uv pip install --python .venv/bin/python -r requirements.txt
+# 装好以后，把 config.toml 里 [python] 的 main 和 tts 都写成这个 .venv/bin/python 的完整路径。
+# 不在这里装的：配乐用 ACE-Step 1.5 自己的环境；本地生成音效的 mlx-speech 要 Python 3.13，单独装（见 config.example.toml）。
+numpy
+scipy
+soundfile
+matplotlib
+# 建索引、用文字找声音（CLAP）
+torch
+transformers
+# 配音和听写，只有苹果芯片的 Mac 能装
+mlx-audio; sys_platform == "darwin" and platform_machine == "arm64"
+mlx-whisper; sys_platform == "darwin" and platform_machine == "arm64"

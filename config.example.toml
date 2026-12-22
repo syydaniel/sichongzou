@@ -1,0 +1,118 @@
+# 四重奏的配置样例。复制成 config.toml 再改（config.toml 只留在你自己的电脑上）。
+# 路径都可以写 ~。脚本里不放任何人电脑上的路径，全部从这里读。
+
+[python]
+# main 和 tts 可以用同一个：照 requirements.txt 装好以后，两个都写成 "<技能目录>/.venv/bin/python"。
+# 检索、摆放、环境声、混音用的 Python：要有 numpy、scipy、soundfile、matplotlib；建索引和检索还要 torch、transformers
+main = "python3"
+# 配音：装了 mlx-audio、mlx-whisper 的 Python（Apple 芯片）
+tts = "python3"
+# 配乐：ACE-Step 1.5 自己的虚拟环境
+music = "~/ACE-Step-1.5/.venv/bin/python"
+# 本地生成音效：mlx-speech 的命令（MOSS-SoundEffect），要 Python 3.13，单独装：uv tool install --python 3.13 mlx-speech
+sfx_gen = "mlx-speech"
+
+[paths]
+# 本机音效库的索引放这里（向量和测量结果，不含音频本身）
+index_dir = "~/.cache/sichongzou"
+# 下载的声音放这里；每个项目也可以在命令行用 --out 另给
+downloads = "~/Music/sichongzou_downloads"
+
+# ---------- 本机音效库：一个库一段 [[library]] ----------
+# license 写许可的名字，license_note 写要点；credit = true 表示要进片尾鸣谢。
+# 有授权依据的库才放进来。
+
+[[library]]
+name = "sonniss"
+path = "~/Music/SFX/Sonniss_GDC2026"          # 改成你放 Sonniss 包的位置
+license = "Sonniss GDC Game Audio Bundle"
+license_note = "可商用、不用署名；不能把音效本身单独转卖或再分发（包内 License - GDC Game Audio.pdf）"
+credit = false
+
+[[library]]
+name = "fairlight"
+path = "~/Movies/Fairlight Sound Library"      # 改成你装 Fairlight 音效库的位置
+db = "Database/SoundLib.db"      # 库自带的数据库（只读打开），读里面的描述
+license = "Fairlight Sound Library（Blackmagic Design 随 DaVinci Resolve 提供）"
+license_note = "只能用在 DaVinci Resolve 里制作并完成的项目里；成片可以发布、商用，不用署名；不能把音效文件本身再分发（许可第 1.2、1.4 条）"
+credit = false
+
+[[library]]
+name = "pixabay_local"
+path = "~/Music/SFX/pixabay"                  # 你手动下载的 Pixabay 音效
+sidecar = "list.tsv"             # 来源表：某一列是原网址，用来写授权表
+license = "Pixabay Content License"
+license_note = "可商用、不用署名；不能原样单独转卖"
+credit = false
+
+[clap]
+model = "laion/larger_clap_general"
+device = "auto"          # auto：有 Apple 显卡用 mps，否则 cpu
+window_s = 10            # 每个窗口 10 秒（模型本身的长度）
+max_windows = 24         # 长文件最多取几个窗口，均匀铺满全长
+batch = 16
+max_decode_s = 1200      # 超过 20 分钟的文件只读前 20 分钟
+
+[search]
+top = 8
+keyword_weight = 0.06    # 文件名、文件夹名、库里描述含有检索词时的加分上限（CLAP 相似度一般在 0.1–0.6）
+font = ""                # 候选图里的中文字体文件；空着就自动找系统里的
+
+[voice]
+# 你自己的声音：一段 10–20 秒的干净录音和它的文字。技能里不带任何人的声音样本
+ref_audio = ""
+ref_text = ""
+model = "mlx-community/Qwen3-TTS-12Hz-1.7B-Base-bf16"
+design_model = "mlx-community/Qwen3-TTS-12Hz-1.7B-VoiceDesign-bf16"
+whisper = "mlx-community/whisper-large-v3-turbo"
+takes = 4                # 每句最多念几遍
+good_enough = 0.97       # 听写准确率到这个数、句尾没被截断，念够 2 遍就停
+
+[music]
+acestep_root = "~/ACE-Step-1.5"
+model = "acestep-v15-xl-sft"
+lm = "acestep-5Hz-lm-4B"
+steps = 50
+guidance = 5.0
+# 「不要鼓」写在负面提示里，描述里只写 beatless：把 no drums 写进描述反而会把鼓的词带进来
+negative = "drums, percussion, beat, vocals, lo-fi noisy recording, tape hiss, harsh bright treble, whistling tones"
+
+[sfx_gen]
+model = "appautomaton/openmoss-sound-effect-mlx"
+seconds = 4
+
+[download]
+# 只往下拉，不上传任何东西。user_agent 按维基媒体的要求写清是什么程序；contact 想留联系方式再填
+user_agent = "sichongzou/0.1 (local sound-design script; downloads CC0/CC BY audio only)"
+contact = ""
+licenses = ["cc0", "by"]        # 只收这两种；BY 的自动进鸣谢。NC、ND、SA 和许可不明的不收
+openverse_min_interval_s = 2.0  # 两次请求之间至少隔几秒（核对结果见 reference/下载渠道核对.md）
+commons_min_interval_s = 1.0
+max_file_mb = 60
+
+[mix]
+target_lufs = -16.0             # 整片（B站）
+max_true_peak = -1.5            # dBTP
+max_limit_db = 3.0              # 限幅最多压这么多；再多就不往上推整片响度，体检报告里说是哪个声音顶的
+voice_level = -18.0             # 人声有声部分的短时响度先拉到这里，其余各层都拿它比
+music_under_voice_lu = 15.0     # 说话时配乐比人声低多少 LU
+music_under_voice_range = [13.0, 18.0]
+music_under_voice_explain_lu = 18.0   # 解释难点的段落
+music_alone_lu = 8.0            # 没人说话时，配乐比人声的基准低多少
+check_window_s = 30             # 每这么长一个窗口复查「说话时配乐比人声低多少」
+key_line_music_gap_s = 0.5      # 体检看关键句前这么长里配乐有没有突然断掉（规则：关键句底下照常垫着，不停）
+vo_chain = true                 # 人声统一处理（低切、2.8 kHz 轻提、2.5:1 轻压）；已经处理好的人声写 false
+vo_peak_over_lufs = 15.0        # 每句人声的真峰值最多比这句的响度高这么多 dB（快速限幅压爆破音）；0 = 不管
+duck_db = 2.0                   # 侧链只小幅让路
+duck_attack_ms = 20
+duck_release_ms = 900
+amb_under_music_lu = 7.0        # 环境声比同一时段的配乐低多少
+alone_after_s = 4.0             # 两句话隔开这么久以上，中间就按「没人说话」算（配乐、环境声都可以响一些）
+amb_gap_s = 1.5                 # 两句话之间空当超过这么长
+amb_gap_lift_db = 2.5           # 环境声抬多少
+sfx_under_voice_lu = 10.0       # 普通音效的最大瞬时响度比人声低多少
+sfx_peak_over_voice_db = 12.0   # 音效的真峰值最多比人声基准高这么多（尖的开关声、碰撞声会被压一下）
+sfx_merge_ms = 60               # 这么近的两个音效合成一个
+sfx_min_attack_ms = 6.0         # 量出来低于这个算起音太快（8 毫秒升余弦量出来约 6.4）
+sfx_max_hf_pct = 10.0           # 3 kHz 以上占比的提醒线（%）
+phone_min_voice_lu = 10.0       # 手机外放模拟时，人声至少比其余三层高多少

@@ -1,0 +1,967 @@
+{
+ "events": [
+  {
+   "id": "k001",
+   "t": 0.0,
+   "sound": "keyboard",
+   "gain_db": 0.0,
+   "pan": -0.12,
+   "role": "normal",
+   "note": "打字 L"
+  },
+  {
+   "id": "k002",
+   "t": 0.0893,
+   "sound": "keyboard",
+   "gain_db": 0.0,
+   "pan": 0.12,
+   "role": "normal",
+   "note": "打字 R"
+  },
+  {
+   "id": "k003",
+   "t": 0.1786,
+   "sound": "keyboard",
+   "gain_db": 0.0,
+   "pan": -0.12,
+   "role": "normal",
+   "note": "打字 L"
+  },
+  {
+   "id": "k004",
+   "t": 0.2679,
+   "sound": "keyboard",
+   "gain_db": -13.12,
+   "pan": 0.12,
+   "role": "normal",
+   "note": "打字 R 轻"
+  },
+  {
+   "id": "k005",
+   "t": 0.3571,
+   "sound": "keyboard",
+   "gain_db": 0.0,
+   "pan": -0.12,
+   "role": "normal",
+   "note": "打字 L"
+  },
+  {
+   "id": "k006",
+   "t": 0.4464,
+   "sound": "keyboard",
+   "gain_db": 0.0,
+   "pan": 0.12,
+   "role": "normal",
+   "note": "打字 R"
+  },
+  {
+   "id": "k007",
+   "t": 0.5357,
+   "sound": "keyboard",
+   "gain_db": -13.12,
+   "pan": -0.12,
+   "role": "normal",
+   "note": "打字 L 轻"
+  },
+  {
+   "id": "k008",
+   "t": 0.625,
+   "sound": "keyboard",
+   "gain_db": 0.0,
+   "pan": 0.12,
+   "role": "normal",
+   "note": "打字 R"
+  },
+  {
+   "id": "k009",
+   "t": 0.7143,
+   "sound": "keyboard",
+   "gain_db": 0.0,
+   "pan": -0.12,
+   "role": "normal",
+   "note": "打字 L"
+  },
+  {
+   "id": "k010",
+   "t": 0.8036,
+   "sound": "keyboard",
+   "gain_db": 0.0,
+   "pan": 0.12,
+   "role": "normal",
+   "note": "打字 R"
+  },
+  {
+   "id": "k011",
+   "t": 0.8929,
+   "sound": "keyboard",
+   "gain_db": 0.0,
+   "pan": -0.12,
+   "role": "normal",
+   "note": "打字 L"
+  },
+  {
+   "id": "k012",
+   "t": 0.9821,
+   "sound": "keyboard",
+   "gain_db": 0.0,
+   "pan": 0.12,
+   "role": "normal",
+   "note": "打字 R"
+  },
+  {
+   "id": "k013",
+   "t": 1.0714,
+   "sound": "keyboard",
+   "gain_db": 0.0,
+   "pan": -0.12,
+   "role": "normal",
+   "note": "打字 L"
+  },
+  {
+   "id": "k014",
+   "t": 1.1607,
+   "sound": "keyboard",
+   "gain_db": -13.12,
+   "pan": 0.12,
+   "role": "normal",
+   "note": "打字 R 轻"
+  },
+  {
+   "id": "k015",
+   "t": 1.25,
+   "sound": "keyboard",
+   "gain_db": 0.0,
+   "pan": -0.12,
+   "role": "normal",
+   "note": "打字 L"
+  },
+  {
+   "id": "k016",
+   "t": 1.3393,
+   "sound": "keyboard",
+   "gain_db": 0.0,
+   "pan": 0.12,
+   "role": "normal",
+   "note": "打字 R"
+  },
+  {
+   "id": "k017",
+   "t": 1.4286,
+   "sound": "keyboard",
+   "gain_db": -13.12,
+   "pan": -0.12,
+   "role": "normal",
+   "note": "打字 L 轻"
+  },
+  {
+   "id": "k018",
+   "t": 1.5179,
+   "sound": "keyboard",
+   "gain_db": 0.0,
+   "pan": 0.12,
+   "role": "normal",
+   "note": "打字 R"
+  },
+  {
+   "id": "k019",
+   "t": 1.6071,
+   "sound": "keyboard",
+   "gain_db": 0.0,
+   "pan": -0.12,
+   "role": "normal",
+   "note": "打字 L"
+  },
+  {
+   "id": "k020",
+   "t": 1.6964,
+   "sound": "keyboard",
+   "gain_db": 0.0,
+   "pan": 0.12,
+   "role": "normal",
+   "note": "打字 R"
+  },
+  {
+   "id": "k021",
+   "t": 1.7857,
+   "sound": "keyboard",
+   "gain_db": 0.0,
+   "pan": -0.12,
+   "role": "normal",
+   "note": "打字 L"
+  },
+  {
+   "id": "k022",
+   "t": 1.875,
+   "sound": "keyboard",
+   "gain_db": 0.0,
+   "pan": 0.12,
+   "role": "normal",
+   "note": "打字 R"
+  },
+  {
+   "id": "k023",
+   "t": 1.9643,
+   "sound": "keyboard",
+   "gain_db": -13.12,
+   "pan": -0.12,
+   "role": "normal",
+   "note": "打字 L 轻"
+  },
+  {
+   "id": "k024",
+   "t": 2.0536,
+   "sound": "keyboard",
+   "gain_db": -13.12,
+   "pan": 0.12,
+   "role": "normal",
+   "note": "打字 R 轻"
+  },
+  {
+   "id": "k025",
+   "t": 2.1429,
+   "sound": "keyboard",
+   "gain_db": -13.12,
+   "pan": -0.12,
+   "role": "normal",
+   "note": "打字 L 轻"
+  },
+  {
+   "id": "k026",
+   "t": 2.2321,
+   "sound": "keyboard",
+   "gain_db": 0.0,
+   "pan": 0.12,
+   "role": "normal",
+   "note": "打字 R"
+  },
+  {
+   "id": "k027",
+   "t": 2.3214,
+   "sound": "keyboard",
+   "gain_db": 0.0,
+   "pan": -0.12,
+   "role": "normal",
+   "note": "打字 L"
+  },
+  {
+   "id": "k028",
+   "t": 2.4107,
+   "sound": "keyboard",
+   "gain_db": 0.0,
+   "pan": 0.12,
+   "role": "normal",
+   "note": "打字 R"
+  },
+  {
+   "id": "k029",
+   "t": 2.5,
+   "sound": "keyboard",
+   "gain_db": 0.0,
+   "pan": -0.12,
+   "role": "normal",
+   "note": "打字 L"
+  },
+  {
+   "id": "k030",
+   "t": 2.5893,
+   "sound": "keyboard",
+   "gain_db": -13.12,
+   "pan": 0.12,
+   "role": "normal",
+   "note": "打字 R 轻"
+  },
+  {
+   "id": "k031",
+   "t": 2.6786,
+   "sound": "keyboard",
+   "gain_db": 0.0,
+   "pan": -0.12,
+   "role": "normal",
+   "note": "打字 L"
+  },
+  {
+   "id": "k032",
+   "t": 2.7679,
+   "sound": "keyboard",
+   "gain_db": 0.0,
+   "pan": 0.12,
+   "role": "normal",
+   "note": "打字 R"
+  },
+  {
+   "id": "k033",
+   "t": 2.8571,
+   "sound": "keyboard",
+   "gain_db": 0.0,
+   "pan": -0.12,
+   "role": "normal",
+   "note": "打字 L"
+  },
+  {
+   "id": "k034",
+   "t": 2.9464,
+   "sound": "keyboard",
+   "gain_db": 0.0,
+   "pan": 0.12,
+   "role": "normal",
+   "note": "打字 R"
+  },
+  {
+   "id": "k035",
+   "t": 3.0357,
+   "sound": "keyboard",
+   "gain_db": 0.0,
+   "pan": -0.12,
+   "role": "normal",
+   "note": "打字 L"
+  },
+  {
+   "id": "k036",
+   "t": 3.125,
+   "sound": "keyboard",
+   "gain_db": 0.0,
+   "pan": 0.12,
+   "role": "normal",
+   "note": "打字 R"
+  },
+  {
+   "id": "k037",
+   "t": 3.2143,
+   "sound": "keyboard",
+   "gain_db": 0.0,
+   "pan": -0.12,
+   "role": "normal",
+   "note": "打字 L"
+  },
+  {
+   "id": "k038",
+   "t": 3.3036,
+   "sound": "keyboard",
+   "gain_db": 0.0,
+   "pan": 0.12,
+   "role": "normal",
+   "note": "打字 R"
+  },
+  {
+   "id": "k039",
+   "t": 3.3929,
+   "sound": "keyboard",
+   "gain_db": 0.0,
+   "pan": -0.12,
+   "role": "normal",
+   "note": "打字 L"
+  },
+  {
+   "id": "k040",
+   "t": 3.4821,
+   "sound": "keyboard",
+   "gain_db": -13.12,
+   "pan": 0.12,
+   "role": "normal",
+   "note": "打字 R 轻"
+  },
+  {
+   "id": "k041",
+   "t": 3.5714,
+   "sound": "keyboard",
+   "gain_db": 0.0,
+   "pan": -0.12,
+   "role": "normal",
+   "note": "打字 L"
+  },
+  {
+   "id": "k042",
+   "t": 3.6607,
+   "sound": "keyboard",
+   "gain_db": -13.12,
+   "pan": 0.12,
+   "role": "normal",
+   "note": "打字 R 轻"
+  },
+  {
+   "id": "k043",
+   "t": 3.75,
+   "sound": "keyboard",
+   "gain_db": -13.12,
+   "pan": -0.12,
+   "role": "normal",
+   "note": "打字 L 轻"
+  },
+  {
+   "id": "k044",
+   "t": 3.8393,
+   "sound": "keyboard",
+   "gain_db": 0.0,
+   "pan": 0.12,
+   "role": "normal",
+   "note": "打字 R"
+  },
+  {
+   "id": "k045",
+   "t": 3.9286,
+   "sound": "keyboard",
+   "gain_db": 0.0,
+   "pan": -0.12,
+   "role": "normal",
+   "note": "打字 L"
+  },
+  {
+   "id": "k046",
+   "t": 4.0179,
+   "sound": "keyboard",
+   "gain_db": 0.0,
+   "pan": 0.12,
+   "role": "normal",
+   "note": "打字 R"
+  },
+  {
+   "id": "k047",
+   "t": 4.1071,
+   "sound": "keyboard",
+   "gain_db": 0.0,
+   "pan": -0.12,
+   "role": "normal",
+   "note": "打字 L"
+  },
+  {
+   "id": "k048",
+   "t": 4.1964,
+   "sound": "keyboard",
+   "gain_db": 0.0,
+   "pan": 0.12,
+   "role": "normal",
+   "note": "打字 R"
+  },
+  {
+   "id": "k049",
+   "t": 4.2857,
+   "sound": "keyboard",
+   "gain_db": 0.0,
+   "pan": -0.12,
+   "role": "normal",
+   "note": "打字 L"
+  },
+  {
+   "id": "k050",
+   "t": 4.375,
+   "sound": "keyboard",
+   "gain_db": 0.0,
+   "pan": 0.12,
+   "role": "normal",
+   "note": "打字 R"
+  },
+  {
+   "id": "k051",
+   "t": 4.4643,
+   "sound": "keyboard",
+   "gain_db": 0.0,
+   "pan": -0.12,
+   "role": "normal",
+   "note": "打字 L"
+  },
+  {
+   "id": "k052",
+   "t": 4.5536,
+   "sound": "keyboard",
+   "gain_db": -13.12,
+   "pan": 0.12,
+   "role": "normal",
+   "note": "打字 R 轻"
+  },
+  {
+   "id": "k053",
+   "t": 4.6429,
+   "sound": "keyboard",
+   "gain_db": 0.0,
+   "pan": -0.12,
+   "role": "normal",
+   "note": "打字 L"
+  },
+  {
+   "id": "k054",
+   "t": 4.7321,
+   "sound": "keyboard",
+   "gain_db": 0.0,
+   "pan": 0.12,
+   "role": "normal",
+   "note": "打字 R"
+  },
+  {
+   "id": "k055",
+   "t": 4.8214,
+   "sound": "keyboard",
+   "gain_db": 0.0,
+   "pan": -0.12,
+   "role": "normal",
+   "note": "打字 L"
+  },
+  {
+   "id": "k056",
+   "t": 4.9107,
+   "sound": "keyboard",
+   "gain_db": 0.0,
+   "pan": 0.12,
+   "role": "normal",
+   "note": "打字 R"
+  },
+  {
+   "id": "k057",
+   "t": 5.0,
+   "sound": "keyboard",
+   "gain_db": 0.0,
+   "pan": -0.12,
+   "role": "normal",
+   "note": "打字 L"
+  },
+  {
+   "id": "k058",
+   "t": 5.0893,
+   "sound": "keyboard",
+   "gain_db": 0.0,
+   "pan": 0.12,
+   "role": "normal",
+   "note": "打字 R"
+  },
+  {
+   "id": "k059",
+   "t": 5.1786,
+   "sound": "keyboard",
+   "gain_db": 0.0,
+   "pan": -0.12,
+   "role": "normal",
+   "note": "打字 L"
+  },
+  {
+   "id": "k060",
+   "t": 5.2679,
+   "sound": "keyboard",
+   "gain_db": 0.0,
+   "pan": 0.12,
+   "role": "normal",
+   "note": "打字 R"
+  },
+  {
+   "id": "k061",
+   "t": 5.3571,
+   "sound": "keyboard",
+   "gain_db": 0.0,
+   "pan": -0.12,
+   "role": "normal",
+   "note": "打字 L"
+  },
+  {
+   "id": "k062",
+   "t": 5.4464,
+   "sound": "keyboard",
+   "gain_db": 0.0,
+   "pan": 0.12,
+   "role": "normal",
+   "note": "打字 R"
+  },
+  {
+   "id": "k063",
+   "t": 5.5357,
+   "sound": "keyboard",
+   "gain_db": -13.12,
+   "pan": -0.12,
+   "role": "normal",
+   "note": "打字 L 轻"
+  },
+  {
+   "id": "k064",
+   "t": 5.625,
+   "sound": "keyboard",
+   "gain_db": 0.0,
+   "pan": 0.12,
+   "role": "normal",
+   "note": "打字 R"
+  },
+  {
+   "id": "k065",
+   "t": 5.7143,
+   "sound": "keyboard",
+   "gain_db": 0.0,
+   "pan": -0.12,
+   "role": "normal",
+   "note": "打字 L"
+  },
+  {
+   "id": "k066",
+   "t": 5.8036,
+   "sound": "keyboard",
+   "gain_db": 0.0,
+   "pan": 0.12,
+   "role": "normal",
+   "note": "打字 R"
+  },
+  {
+   "id": "k067",
+   "t": 5.8929,
+   "sound": "keyboard",
+   "gain_db": 0.0,
+   "pan": -0.12,
+   "role": "normal",
+   "note": "打字 L"
+  },
+  {
+   "id": "k068",
+   "t": 5.9821,
+   "sound": "keyboard",
+   "gain_db": 0.0,
+   "pan": 0.12,
+   "role": "normal",
+   "note": "打字 R"
+  },
+  {
+   "id": "k069",
+   "t": 6.0714,
+   "sound": "keyboard",
+   "gain_db": 0.0,
+   "pan": -0.12,
+   "role": "normal",
+   "note": "打字 L"
+  },
+  {
+   "id": "k070",
+   "t": 6.1607,
+   "sound": "keyboard",
+   "gain_db": 0.0,
+   "pan": 0.12,
+   "role": "normal",
+   "note": "打字 R"
+  },
+  {
+   "id": "k071",
+   "t": 6.25,
+   "sound": "keyboard",
+   "gain_db": 0.0,
+   "pan": -0.12,
+   "role": "normal",
+   "note": "打字 L"
+  },
+  {
+   "id": "k072",
+   "t": 6.3393,
+   "sound": "keyboard",
+   "gain_db": -13.12,
+   "pan": 0.12,
+   "role": "normal",
+   "note": "打字 R 轻"
+  },
+  {
+   "id": "k073",
+   "t": 6.4286,
+   "sound": "keyboard",
+   "gain_db": 0.0,
+   "pan": -0.12,
+   "role": "normal",
+   "note": "打字 L"
+  },
+  {
+   "id": "k074",
+   "t": 6.5179,
+   "sound": "keyboard",
+   "gain_db": 0.0,
+   "pan": 0.12,
+   "role": "normal",
+   "note": "打字 R"
+  },
+  {
+   "id": "k075",
+   "t": 6.6071,
+   "sound": "keyboard",
+   "gain_db": 0.0,
+   "pan": -0.12,
+   "role": "normal",
+   "note": "打字 L"
+  },
+  {
+   "id": "k076",
+   "t": 6.6964,
+   "sound": "keyboard",
+   "gain_db": -13.12,
+   "pan": 0.12,
+   "role": "normal",
+   "note": "打字 R 轻"
+  },
+  {
+   "id": "k077",
+   "t": 6.7857,
+   "sound": "keyboard",
+   "gain_db": 0.0,
+   "pan": -0.12,
+   "role": "normal",
+   "note": "打字 L"
+  },
+  {
+   "id": "k078",
+   "t": 6.875,
+   "sound": "keyboard",
+   "gain_db": -13.12,
+   "pan": 0.12,
+   "role": "normal",
+   "note": "打字 R 轻"
+  },
+  {
+   "id": "k079",
+   "t": 6.9643,
+   "sound": "keyboard",
+   "gain_db": 0.0,
+   "pan": -0.12,
+   "role": "normal",
+   "note": "打字 L"
+  },
+  {
+   "id": "k080",
+   "t": 7.0536,
+   "sound": "keyboard",
+   "gain_db": -13.12,
+   "pan": 0.12,
+   "role": "normal",
+   "note": "打字 R 轻"
+  },
+  {
+   "id": "k081",
+   "t": 7.1429,
+   "sound": "keyboard",
+   "gain_db": -14.46,
+   "pan": -0.12,
+   "role": "normal",
+   "note": "打字 L 轻"
+  },
+  {
+   "id": "k082",
+   "t": 7.2321,
+   "sound": "keyboard",
+   "gain_db": -18.15,
+   "pan": 0.12,
+   "role": "normal",
+   "note": "打字 R 轻"
+  },
+  {
+   "id": "k083",
+   "t": 8.75,
+   "sound": "keyboard",
+   "gain_db": -5.68,
+   "pan": -0.12,
+   "role": "normal",
+   "note": "打字 L"
+  },
+  {
+   "id": "k084",
+   "t": 8.8393,
+   "sound": "keyboard",
+   "gain_db": -1.14,
+   "pan": 0.12,
+   "role": "normal",
+   "note": "打字 R"
+  },
+  {
+   "id": "k085",
+   "t": 8.9286,
+   "sound": "keyboard",
+   "gain_db": -2.64,
+   "pan": -0.12,
+   "role": "normal",
+   "note": "打字 L"
+  },
+  {
+   "id": "k086",
+   "t": 9.0179,
+   "sound": "keyboard",
+   "gain_db": -7.13,
+   "pan": 0.12,
+   "role": "normal",
+   "note": "打字 R"
+  },
+  {
+   "id": "k087",
+   "t": 19.1964,
+   "sound": "keyboard",
+   "gain_db": -8.27,
+   "pan": 0.12,
+   "role": "normal",
+   "note": "打字 R"
+  },
+  {
+   "id": "k088",
+   "t": 19.2857,
+   "sound": "keyboard",
+   "gain_db": -15.7,
+   "pan": -0.12,
+   "role": "normal",
+   "note": "打字 L 轻"
+  },
+  {
+   "id": "k089",
+   "t": 19.375,
+   "sound": "keyboard",
+   "gain_db": 0.0,
+   "pan": 0.12,
+   "role": "normal",
+   "note": "打字 R"
+  },
+  {
+   "id": "k090",
+   "t": 19.4643,
+   "sound": "keyboard",
+   "gain_db": 0.0,
+   "pan": -0.12,
+   "role": "normal",
+   "note": "打字 L"
+  },
+  {
+   "id": "k091",
+   "t": 19.5536,
+   "sound": "keyboard",
+   "gain_db": 0.0,
+   "pan": 0.12,
+   "role": "normal",
+   "note": "打字 R"
+  },
+  {
+   "id": "k092",
+   "t": 19.6429,
+   "sound": "keyboard",
+   "gain_db": 0.0,
+   "pan": -0.12,
+   "role": "normal",
+   "note": "打字 L"
+  },
+  {
+   "id": "k093",
+   "t": 19.7321,
+   "sound": "keyboard",
+   "gain_db": 0.0,
+   "pan": 0.12,
+   "role": "normal",
+   "note": "打字 R"
+  },
+  {
+   "id": "k094",
+   "t": 19.8214,
+   "sound": "keyboard",
+   "gain_db": 0.0,
+   "pan": -0.12,
+   "role": "normal",
+   "note": "打字 L"
+  },
+  {
+   "id": "k095",
+   "t": 19.9107,
+   "sound": "keyboard",
+   "gain_db": 0.0,
+   "pan": 0.12,
+   "role": "normal",
+   "note": "打字 R"
+  },
+  {
+   "id": "k096",
+   "t": 20.0,
+   "sound": "keyboard",
+   "gain_db": 0.0,
+   "pan": -0.12,
+   "role": "normal",
+   "note": "打字 L"
+  },
+  {
+   "id": "k097",
+   "t": 20.0893,
+   "sound": "keyboard",
+   "gain_db": 0.0,
+   "pan": 0.12,
+   "role": "normal",
+   "note": "打字 R"
+  },
+  {
+   "id": "k098",
+   "t": 20.1786,
+   "sound": "keyboard",
+   "gain_db": 0.0,
+   "pan": -0.12,
+   "role": "normal",
+   "note": "打字 L"
+  },
+  {
+   "id": "k099",
+   "t": 20.2679,
+   "sound": "keyboard",
+   "gain_db": 0.0,
+   "pan": 0.12,
+   "role": "normal",
+   "note": "打字 R"
+  },
+  {
+   "id": "k100",
+   "t": 20.3571,
+   "sound": "keyboard",
+   "gain_db": 0.0,
+   "pan": -0.12,
+   "role": "normal",
+   "note": "打字 L"
+  },
+  {
+   "id": "k101",
+   "t": 20.4464,
+   "sound": "keyboard",
+   "gain_db": -13.12,
+   "pan": 0.12,
+   "role": "normal",
+   "note": "打字 R 轻"
+  },
+  {
+   "id": "k102",
+   "t": 20.5357,
+   "sound": "keyboard",
+   "gain_db": -13.12,
+   "pan": -0.12,
+   "role": "normal",
+   "note": "打字 L 轻"
+  },
+  {
+   "id": "k103",
+   "t": 20.625,
+   "sound": "keyboard",
+   "gain_db": 0.0,
+   "pan": 0.12,
+   "role": "normal",
+   "note": "打字 R"
+  },
+  {
+   "id": "k104",
+   "t": 20.7143,
+   "sound": "keyboard",
+   "gain_db": -13.12,
+   "pan": -0.12,
+   "role": "normal",
+   "note": "打字 L 轻"
+  },
+  {
+   "id": "k105",
+   "t": 20.8036,
+   "sound": "keyboard",
+   "gain_db": 0.0,
+   "pan": 0.12,
+   "role": "normal",
+   "note": "打字 R"
+  },
+  {
+   "id": "k106",
+   "t": 20.8929,
+   "sound": "keyboard",
+   "gain_db": 0.0,
+   "pan": -0.12,
+   "role": "normal",
+   "note": "打字 L"
+  },
+  {
+   "id": "k107",
+   "t": 20.9821,
+   "sound": "keyboard",
+   "gain_db": 0.0,
+   "pan": 0.12,
+   "role": "normal",
+   "note": "打字 R"
+  }
+ ]
+}

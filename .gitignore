@@ -1,0 +1,14 @@
+# 本机配置（里面有你电脑上的路径和联系方式）
+config.toml
+# 不放任何声音文件
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.aif
+*.aiff
+*.m4a
+.venv/
+__pycache__/
+*.pyc
+.DS_Store

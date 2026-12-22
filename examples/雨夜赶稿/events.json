@@ -1,0 +1,532 @@
+{
+ "title": "雨夜赶稿（四重奏的完整例子：21 秒、7 个镜头、1 句台词、2 段配乐、9 种音效、3 条环境底子）",
+ "fps": 24,
+ "frame_start": 1,
+ "duration": 21.0,
+ "video": "画面.mp4",
+ "include": [
+  "键盘事件.json"
+ ],
+ "shots": [
+  {
+   "id": "S1",
+   "from": 0.0,
+   "to": 3.5,
+   "space": "real",
+   "where": "街上，看亮灯的窗",
+   "mood": "安静、冷",
+   "sfx": {
+    "mute": [
+     "keyboard"
+    ]
+   }
+  },
+  {
+   "id": "S2",
+   "from": 3.5,
+   "to": 6.5,
+   "space": "real",
+   "where": "屋里，键盘特写",
+   "mood": "专注"
+  },
+  {
+   "id": "S3",
+   "from": 6.5,
+   "to": 9.0,
+   "space": "real",
+   "where": "屋里，侧桌的水壶",
+   "mood": "专注 → 吓一跳"
+  },
+  {
+   "id": "S4",
+   "from": 9.0,
+   "to": 11.5,
+   "space": "real",
+   "where": "屋里，便签本和纸篓",
+   "mood": "轻松"
+  },
+  {
+   "id": "S5",
+   "from": 11.5,
+   "to": 13.0,
+   "space": "real",
+   "where": "屋里全景，闪电",
+   "mood": "紧"
+  },
+  {
+   "id": "S6",
+   "from": 13.0,
+   "to": 16.5,
+   "space": "real",
+   "where": "屋里，看窗外",
+   "mood": "静"
+  },
+  {
+   "id": "S7",
+   "from": 16.5,
+   "to": 21.0,
+   "space": "real",
+   "where": "窗外隔着玻璃，拉回街上",
+   "mood": "收",
+   "sfx": {
+    "gain_db": -8,
+    "fx": {
+     "glass": {
+      "cutoff": 1600,
+      "loss_db": -4
+     }
+    }
+   }
+  }
+ ],
+ "vo": [
+  {
+   "id": "L1",
+   "from": 16.95,
+   "to": 18.45,
+   "text": "写完这段，就睡。",
+   "key": true,
+   "who": "小卡",
+   "design": "一个小机器人的声音：音色干净偏亮，语速稍慢，带一点困意，像深夜自言自语"
+  }
+ ],
+ "music": {
+  "sections": [
+   {
+    "from": 0.0,
+    "to": 11.46,
+    "mood": "夜里的钢琴，慢，单音淡入",
+    "explain": false,
+    "file": "sound/music/night_4101_master.wav",
+    "in": 0,
+    "stop": true,
+    "name": "night",
+    "caption_en": "Slow late-night solo upright piano, sparse single notes in the low-middle register, soft felt hammers",
+    "bpm": 64,
+    "key": "A minor"
+   },
+   {
+    "from": 16.5,
+    "to": 21.0,
+    "mood": "钢琴回来，收在一个和弦上",
+    "explain": false,
+    "file": "sound/music/night_4101_master.wav",
+    "in": "tail",
+    "fade_in": 0.8,
+    "name": "night_end",
+    "caption_en": "Slow late-night solo upright piano returning softly and resolving on a quiet A minor chord",
+    "bpm": 64,
+    "key": "A minor"
+   }
+  ],
+  "note": "闪电（第 288 帧，11.96 秒）前半秒配乐停住，S5、S6 不放配乐，S7 回来"
+ },
+ "sounds": {
+  "keyboard": {
+   "layer": "sfx",
+   "level_db": -7,
+   "vary_cents": 35,
+   "gain_jitter_db": 1.5,
+   "align": "onset",
+   "fade_out": 0.02,
+   "fx": {
+    "room": {
+     "size": "small",
+     "wet": 0.08,
+     "keep_tail": false
+    }
+   },
+   "files": [
+    {
+     "path": "lib:fairlight/Media Files/Typing On Computer Keyboard.M.wav",
+     "slice": {
+      "from": 0.5,
+      "to": 9.6,
+      "max": 8,
+      "len": 0.12,
+      "min_gap": 0.07
+     }
+    },
+    {
+     "path": "lib:fairlight/Media Files/Typing On A Keyboard.M.wav",
+     "slice": {
+      "from": 0.0,
+      "to": 3.0,
+      "max": 4,
+      "len": 0.12,
+      "min_gap": 0.07
+     }
+    }
+   ]
+  },
+  "kettle_click": {
+   "layer": "sfx",
+   "role": "key",
+   "level_db": 3,
+   "vary_cents": 0,
+   "align": "onset",
+   "fx": {
+    "room": {
+     "size": "small",
+     "wet": 0.15
+    }
+   },
+   "files": [
+    {
+     "path": "lib:sonniss/part2/Epic Stock Media - HD Lock And Mechanism Sound Design Kit/MECHLtch_Click Deep Mechanism Latch Button Nearfield Thunk 02_ESM_HDLM.wav",
+     "in": 0.0,
+     "len": 0.45
+    }
+   ]
+  },
+  "page_flip": {
+   "layer": "sfx",
+   "level_db": -2,
+   "align": "onset",
+   "files": [
+    {
+     "path": "lib:sonniss/part2/Cinematic Sound Design - Paper Foley/A4 Printing Paper Rattle Page Turn Tail.wav",
+     "in": 0.0,
+     "len": 1.2
+    }
+   ],
+   "fx": {
+    "lowpass": 7000
+   }
+  },
+  "tear": {
+   "layer": "sfx",
+   "level_db": -5,
+   "align": "onset",
+   "files": [
+    {
+     "path": "lib:fairlight/Media Files/Tearing Paper Out.M.wav",
+     "in": 0.0,
+     "len": 0.8
+    }
+   ],
+   "fx": {
+    "lowpass": 5000
+   }
+  },
+  "crumple": {
+   "layer": "sfx",
+   "level_db": -3,
+   "align": "onset",
+   "files": [
+    {
+     "path": "lib:fairlight/Media Files/Paper Movement Paper Crumple.M.wav",
+     "in": 16.1,
+     "len": 0.5
+    }
+   ],
+   "fx": {
+    "lowpass": 6000
+   }
+  },
+  "bin_land": {
+   "layer": "sfx",
+   "level_db": -6,
+   "align": "onset",
+   "files": [
+    {
+     "path": "lib:fairlight/Media Files/Grabbing Metal Tray On Me.M.wav",
+     "in": 0.05,
+     "len": 0.5
+    }
+   ],
+   "fx": {
+    "lowpass": 5000,
+    "room": {
+     "size": "small",
+     "wet": 0.12
+    }
+   }
+  },
+  "glass_hum": {
+   "layer": "sfx",
+   "level_db": -12,
+   "align": "onset",
+   "vary_cents": 0,
+   "files": [
+    {
+     "synth": "hum",
+     "freq": 68,
+     "len": 0.7
+    }
+   ]
+  },
+  "thunder": {
+   "layer": "sfx",
+   "role": "key",
+   "level_db": 4,
+   "vary_cents": 0,
+   "align": "onset",
+   "files": [
+    {
+     "path": "lib:sonniss/part2/Epic Stock Media - Public Spaces - Storms Lakes Parks and Rural Nature Exteriors/STORM_Texas Rain Thunder Initial Crash Boom Storm 01 Clap Lightning_ESM_CPS.wav",
+     "in": 42.3,
+     "len": 7.0
+    }
+   ],
+   "fade_out": 1.5,
+   "fx": {
+    "glass": {
+     "cutoff": 1400,
+     "loss_db": -3
+    }
+   }
+  },
+  "boil_tail": {
+   "layer": "sfx",
+   "level_db": -12,
+   "vary_cents": 0,
+   "align": "start",
+   "fade_in": 0.3,
+   "fade_out": 1.2,
+   "fx": {
+    "room": {
+     "size": "small",
+     "wet": 0.12
+    }
+   },
+   "files": [
+    {
+     "path": "sound/gen/kettle/kettle_s11.wav",
+     "in": 0.2,
+     "len": 2.4
+    }
+   ]
+  }
+ },
+ "events": [
+  {
+   "id": "boil",
+   "t": 6.55,
+   "sound": "boil_tail",
+   "pan": 0.35,
+   "note": "水开着的咕嘟声（本地生成），跳闸以后慢慢停"
+  },
+  {
+   "id": "kettle",
+   "frame": 177,
+   "sound": "kettle_click",
+   "role": "key",
+   "pan": 0.35,
+   "note": "水壶跳闸，开关弹起同一帧"
+  },
+  {
+   "id": "flip",
+   "t": 9.66,
+   "sound": "page_flip",
+   "pan": -0.2,
+   "dur": 0.7,
+   "note": "掀起第一页"
+  },
+  {
+   "id": "tear",
+   "t": 10.18,
+   "sound": "tear",
+   "pan": -0.15,
+   "note": "撕下第二页"
+  },
+  {
+   "id": "crumple",
+   "t": 10.32,
+   "sound": "crumple",
+   "pan": -0.1,
+   "dur": 0.32,
+   "note": "揉成团"
+  },
+  {
+   "id": "bin",
+   "t": 10.96,
+   "sound": "bin_land",
+   "pan": -0.35,
+   "note": "纸团落进纸篓（出手 10.64 + 飞 0.32 秒）"
+  },
+  {
+   "id": "hum1",
+   "frame": 288,
+   "sound": "glass_hum",
+   "note": "第一下闪电，玻璃轻嗡"
+  },
+  {
+   "id": "hum2",
+   "frame": 298,
+   "sound": "glass_hum",
+   "gain_db": -3,
+   "note": "第二下闪电"
+  },
+  {
+   "id": "thunder",
+   "t": 13.26,
+   "sound": "thunder",
+   "role": "key",
+   "pan": 0.1,
+   "dur": 7.0,
+   "note": "雷比第一下闪电晚 1.3 秒；小卡 13.32 缩一下"
+  }
+ ],
+ "ambience": {
+  "beds": {
+   "rain": {
+    "file": "lib:sonniss/part2/Epic Stock Media - Public Spaces - Storms Lakes Parks and Rural Nature Exteriors/STORM_Texas Rain Thunder Initial Crash Boom Storm 01 Clap Lightning_ESM_CPS.wav",
+    "in": 18.0,
+    "loop": [
+     18.0,
+     40.0
+    ]
+   },
+   "traffic": {
+    "file": "lib:fairlight/Media Files/Light Rain Wet Car Bys.wav",
+    "in": 30.0
+   },
+   "room": {
+    "file": "lib:fairlight/Media Files/Room Tone Ceiling Fan Runs.wav",
+    "in": 3.0,
+    "loop": [
+     2.0,
+     22.0
+    ]
+   }
+  },
+  "segments": [
+   {
+    "shots": [
+     "S1"
+    ],
+    "layers": [
+     {
+      "bed": "rain",
+      "role": "屋外：雨（近，偏右）",
+      "level_db": 0,
+      "fx": {
+       "distance": 1.5,
+       "pan": 0.3
+      }
+     },
+     {
+      "bed": "traffic",
+      "role": "远处车流（切掉高频）",
+      "level_db": -6,
+      "fx": {
+       "distance": 80
+      }
+     }
+    ]
+   },
+   {
+    "shots": [
+     "S2",
+     "S3",
+     "S4",
+     "S5"
+    ],
+    "layers": [
+     {
+      "bed": "rain",
+      "role": "屋里：隔着玻璃的雨",
+      "level_db": -2,
+      "fx": {
+       "glass": true,
+       "room": {
+        "size": "small",
+        "wet": 0.2,
+        "keep_tail": false
+       }
+      }
+     },
+     {
+      "bed": "room",
+      "role": "房间底噪",
+      "level_db": -14,
+      "fx": {
+       "lowpass": 4000
+      }
+     }
+    ]
+   },
+   {
+    "shots": [
+     "S6"
+    ],
+    "gain_db": 2.5,
+    "layers": [
+     {
+      "bed": "rain",
+      "role": "屋里：隔着玻璃的雨（配乐停了，抬高 2.5 dB）",
+      "level_db": -2,
+      "fx": {
+       "glass": true,
+       "room": {
+        "size": "small",
+        "wet": 0.2,
+        "keep_tail": false
+       }
+      }
+     },
+     {
+      "bed": "room",
+      "role": "房间底噪",
+      "level_db": -14,
+      "fx": {
+       "lowpass": 4000
+      }
+     }
+    ]
+   },
+   {
+    "shots": [
+     "S7"
+    ],
+    "layers": [
+     {
+      "bed": "rain",
+      "role": "回到屋外的雨",
+      "level_db": 0,
+      "fx": {
+       "distance": 1.5,
+       "pan": 0.3
+      }
+     },
+     {
+      "bed": "traffic",
+      "role": "远处车流",
+      "level_db": -6,
+      "fx": {
+       "distance": [
+        [
+         0,
+         80
+        ],
+        [
+         4.5,
+         50
+        ]
+       ]
+      }
+     },
+     {
+      "bed": "room",
+      "role": "屋里透出来的底噪，镜头往后拉越来越远",
+      "level_db": -16,
+      "fx": {
+       "glass": true,
+       "distance": [
+        [
+         0,
+         0.6
+        ],
+        [
+         4.5,
+         8
+        ]
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ }
+}
